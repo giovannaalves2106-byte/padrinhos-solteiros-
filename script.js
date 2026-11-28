@@ -92,7 +92,7 @@ function createWhatsAppLink(message) {
 const acceptButton = document.getElementById('acceptButton');
 const declineButton = document.getElementById('declineButton');
 if (acceptButton) {
-  acceptButton.href = createWhatsAppLink(`Olá, Gi e Gui!\n\naceito com muita alegria o convite para ser madrinha do casamento de vocês! Será uma honra fazer parte desse momento tão especial. Contem comigo!`);
+  acceptButton.href = createWhatsAppLink(`Olá, Gi e Gui!\n\nAceito com muita alegria o convite para ser madrinha do casamento de vocês! Será uma honra fazer parte desse momento tão especial. Contem comigo!`);
 }
 if (declineButton) {
   declineButton.href = createWhatsAppLink(`Olá, Gi e Gui!\n\nMuito obrigado pelo convite e por lembrarem de mim com tanto carinho. Infelizmente, não poderei aceitar, mas desejo que o casamento de vocês seja lindo e muito abençoado por Deus.`);
